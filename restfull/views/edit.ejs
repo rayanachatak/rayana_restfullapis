@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>edit your profile</title>
+</head>
+<body>
+    <form method="post" action="/posts/<%= post.id%>?_method=PATCH">
+        <h3>post id:<%= post.id %></h3>
+        <h4>post username:<%= post.content %></h4>
+        <textarea  rows="10" cols="56" name="content"><%= post.content %></textarea>
+        <button>submit!</button>
+    </form>
+    
+    
+</body>
+</html>
